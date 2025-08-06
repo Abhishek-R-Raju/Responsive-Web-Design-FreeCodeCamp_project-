@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link href="styles.css" rel="stylesheet">
+    <title>Technical Documentation Page</title>
+</head>
+
+<body>
+    <nav id="navbar">
+        <header>Python Documentation</header>
+        <ul>
+            <li><a class="nav-link" href="#Introduction">Introduction</a></li>
+            <li><a class="nav-link" href="#What_you_should_already_know">What you should already know</a></li>
+            <li><a class="nav-link" href="#Hello_world">Hello world</a></li>
+            <li><a class="nav-link" href="#Variables">Variables</a></li>
+            <li><a class="nav-link" href="#Data_Types">Data Types</a></li>
+            <li><a class="nav-link" href="#Conditional_Statements">Conditional Statements</a></li>
+            <li><a class="nav-link" href="#Loops">Loops</a></li>
+            <li><a class="nav-link" href="#Functions">Functions</a></li>
+            <li><a class="nav-link" href="#Modules_and_Packages">Modules and Packages</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-doc">
+        <section class="main-section" id="Introduction">
+            <header>Introduction</header>
+            <article>
+                <p>
+                    Python is a versatile programming language known for its simplicity and readability. It is widely
+                    used in web development, data analysis, artificial intelligence, scientific computing, and more.
+                    Python's clean syntax makes it an excellent choice for beginners and professionals alike.
+                </p>
+                <p>
+                    With its extensive standard library and supportive community, Python enables rapid development of
+                    applications across various domains.
+                </p>
+            </article>
+        </section>
+        <section class="main-section" id="What_you_should_already_know">
+            <header>What you should already know</header>
+            <article>
+                <p>Before diving into Python, it's helpful to have some basic programming knowledge:</p>
+                <ul>
+                    <li>
+                        An understanding of common programming concepts such as loops, variables, and functions.
+                    </li>
+                    <li>Familiarity with using text editors or IDEs to write and execute code.</li>
+                    <li>
+                        Basic experience with command-line interfaces for running Python scripts.
+                    </li>
+                </ul>
+            </article>
+        </section>
+        <section class="main-section" id="Hello_world">
+            <header>Hello world</header>
+            <article>
+                The "Hello, World!" program is the simplest way to start with Python. Create a file with the extension
+                <code>.py</code> and add the following code:
+                <code>
+                    print("Hello, World!")
+                </code>
+                Save the file and run it using:
+                <code>
+                    python filename.py
+                </code>
+            </article>
+        </section>
+        <section class="main-section" id="Variables">
+            <header>Variables</header>
+            <p>
+                Variables in Python act as containers for storing data values. You don't need to declare their type
+                explicitly; Python determines the type dynamically.
+            </p>
+            <code>
+                x = 10  # Integer
+                y = "Hello"  # String
+                z = 3.14  # Float
+            </code>
+            <p>
+                Remember, Python is case-sensitive. For instance, <code>myVar</code> and <code>myvar</code> are treated
+                as distinct variables.
+            </p>
+        </section>
+        <section class="main-section" id="Data_Types">
+            <header>Data Types</header>
+            <article>
+                <p>Python provides several built-in data types to accommodate various kinds of data:</p>
+                <ul>
+                    <li><strong>Numeric</strong>: int, float, complex</li>
+                    <li><strong>Sequence</strong>: list, tuple, range</li>
+                    <li><strong>Text</strong>: str</li>
+                    <li><strong>Set</strong>: set, frozenset</li>
+                    <li><strong>Mapping</strong>: dict</li>
+                    <li><strong>Boolean</strong>: bool</li>
+                </ul>
+            </article>
+        </section>
+        <section class="main-section" id="Conditional_Statements">
+            <header>Conditional Statements</header>
+            <article>
+                Python allows decision-making using conditional statements like <code>if</code>, <code>elif</code>, and
+                <code>else</code>:
+                <code>
+                    x = 10
+                    if x > 5:
+                        print("x is greater than 5")
+                    elif x == 5:
+                        print("x is equal to 5")
+                    else:
+                        print("x is less than 5")
+                </code>
+            </article>
+        </section>
+        <section class="main-section" id="Loops">
+            <header>Loops</header>
+            <article>
+                Python supports iteration using loops. Common loop types include:
+                <p><strong>For loop:</strong></p>
+                <code>
+                    for i in range(5):
+                        print(i)
+                </code>
+                <p><strong>While loop:</strong></p>
+                <code>
+                    count = 0
+                    while count < 5:
+                        print(count)
+                        count += 1
+                </code>
+            </article>
+        </section>
+        <section class="main-section" id="Functions">
+            <header>Functions</header>
+            <article>
+                Functions in Python are reusable blocks of code that perform specific tasks. Define a function using
+                <code>def</code>:
+                <code>
+                    def greet(name):
+                        return f"Hello, {name}!"
+
+                    print(greet("Alice"))
+                </code>
+            </article>
+        </section>
+        <section class="main-section" id="Modules_and_Packages">
+            <header>Modules and Packages</header>
+            <article>
+                Python organizes code into modules and packages for better reusability and structure.
+                <p><strong>Modules:</strong></p>
+                Create a module by saving functions in a <code>.py</code> file, and import it in your script with
+                <code>import module_name</code>.
+                <p><strong>Packages:</strong></p>
+                Install external libraries using Python's package manager:
+                <code>
+                    pip install library_name
+                </code>
+            </article>
+        </section>
+    </main>
+</body>
+
+</html>
